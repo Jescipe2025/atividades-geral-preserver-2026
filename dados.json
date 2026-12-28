@@ -1,0 +1,341 @@
+{
+  "updated": "2026-12-28T09:43:00-03:00",
+  "items": [
+    {
+      "id": "a01",
+      "modulo": "Financeiro",
+      "titulo": "Configuração parâmetro de bancos",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a02",
+      "modulo": "Financeiro",
+      "titulo": "Cadastro de ocorrências",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a03",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Remessa BOLETO",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a04",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Remessa TRANSFERÊNCIA",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a05",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Remessa PIX",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a06",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Retorno BOLETO",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a07",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Retorno TRANSFERÊNCIA",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a08",
+      "modulo": "Financeiro",
+      "titulo": "Layouts Retorno PIX",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a09",
+      "modulo": "Financeiro",
+      "titulo": "Layout de leitura DDA (Código de Barras)",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a10",
+      "modulo": "Financeiro",
+      "titulo": "Treinamento Leitura DDA (Código de Barras)",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a11",
+      "modulo": "Financeiro",
+      "titulo": "Configuração Fluxo de Caixa",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a12",
+      "modulo": "Financeiro",
+      "titulo": "Rotina de orçamentos para Fluxo de caixa FAT",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a13",
+      "modulo": "Financeiro",
+      "titulo": "Treinamento Fluxo de Caixa",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a14",
+      "modulo": "Financeiro",
+      "titulo": "Geração de Títulos remessa BOLETO",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a15",
+      "modulo": "Financeiro",
+      "titulo": "Geração de Títulos remessa TRANSFERÊNCIA",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a16",
+      "modulo": "Financeiro",
+      "titulo": "Geração de Títulos remessa PIX",
+      "marks": {
+        "brasil": "SIM",
+        "caixa": "SIM",
+        "safra": "SIM",
+        "santander": "SIM",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a17",
+      "modulo": "Faturamento",
+      "titulo": "Ajustes de notas pendentes (Integração)",
+      "marks": {
+        "brasil": "-",
+        "caixa": "-",
+        "safra": "-",
+        "santander": "-",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a18",
+      "modulo": "Contabilidade",
+      "titulo": "Tela de contabilização de provisões",
+      "marks": {
+        "brasil": "-",
+        "caixa": "-",
+        "safra": "-",
+        "santander": "-",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a19",
+      "modulo": "Contabilidade",
+      "titulo": "Produtos x naturezas (Entrada de Notas)",
+      "marks": {
+        "brasil": "-",
+        "caixa": "-",
+        "safra": "-",
+        "santander": "-",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a20",
+      "modulo": "Contabilidade",
+      "titulo": "Arquivos Anexados Transmite",
+      "marks": {
+        "brasil": "-",
+        "caixa": "-",
+        "safra": "-",
+        "santander": "-",
+        "preserve": "SIM",
+        "vigilancia": "SIM",
+        "servico": "SIM",
+        "terceirizacao": "SIM"
+      },
+      "updatedAt": ""
+    },
+    {
+      "id": "a21",
+      "modulo": "Contabilidade",
+      "titulo": "Contabilidade Transmite (pela Emissão)",
+      "marks": {
+        "brasil": "-",
+        "caixa": "-",
+        "safra": "-",
+        "santander": "-",
+        "preserve": "NAO",
+        "vigilancia": "NAO",
+        "servico": "NAO",
+        "terceirizacao": "NAO"
+      },
+      "updatedAt": ""
+    }
+  ]
+}
