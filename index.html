@@ -130,10 +130,19 @@ main .wrap{width:100%}.save{flex-wrap:wrap;min-width:0}.wrap,.wrap>*{min-width:0
 .sn.sim{background:var(--s-ok-bg);color:var(--s-ok)}.sn.nao{background:var(--s-late-bg);color:var(--s-late)}
 button.sn{cursor:pointer;border-color:currentColor}button.sn:hover{filter:brightness(.95)}button.sn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .na{color:var(--muted)}
+.grid{--b:#1d4ed8;--b-bg:#eaf1fe;--b-h:#cfe0fd;--e:#166534;--e-bg:#f1faf3;--e-h:#cfebd6}
+.grid th.g{font-size:12px;padding:8px 4px}.grid th.g svg{width:17px;height:17px;vertical-align:-4px;margin-right:6px}
+.grid th.g.bco{background:var(--b);color:#fff}.grid th.g.emp{background:var(--e);color:#fff}
+.grid th.bco{background:var(--b-h);color:#1e3a8a}.grid th.emp{background:var(--e-h);color:#14532d}
+.grid td.bco{background:var(--b-bg)}.grid td.emp{background:var(--e-bg)}
+.grid .ini{border-left:3px solid var(--card)}
+.bco .sn{border-radius:20px}.emp .sn{border-radius:5px}
+.bco .sn.sim{background:var(--b);color:#fff;border-color:var(--b)}.emp .sn.sim{background:var(--s-ok);color:#fff;border-color:var(--s-ok)}
+.sn.nao{background:#fff;border-color:var(--s-late)}
 @media(max-width:860px){.grid,.grid tbody{display:block}.grid thead{display:none}
-.grid tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px;padding-bottom:14px;border-top:1px solid var(--border)}
-.grid td{border:0;padding:0 4px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:4px}
-.grid td::before{content:attr(data-l);font-size:10.5px;line-height:1.25;color:var(--muted)}
+.grid tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-bottom:0;border-top:1px solid var(--border)}
+.grid td{border:0;padding:8px 4px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:4px}
+.grid td::before{content:attr(data-g) ' · ' attr(data-l);font-size:10.5px;line-height:1.25;font-weight:600}.grid td.bco::before{color:#1e3a8a}.grid td.emp::before{color:#14532d}.grid .ini{border-left:0}
 .grid td.at{grid-column:1/-1;display:block}.grid td.at::before{content:none}button.sn{min-height:40px}}
 @media(max-width:480px){.grid tr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body>
@@ -268,11 +277,15 @@ function addPanel(){
   +'<p>A linha entra com NÃO em todas as colunas. Depois é só clicar para mudar para SIM.</p>'
   +'<div class="cfg-a"><button class="btn pri" id="a-ok">Incluir linha</button><button class="btn" id="a-close">Fechar</button></div></section>';
 }
+var BANK_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 3 8v2h18V8zM5 11v7h2v-7zm4 0v7h2v-7zm4 0v7h2v-7zm4 0v7h2v-7zM3 19v2h18v-2z"/></svg>';
+var EMP_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 3h10v6h6v12h-7v-4H9v4H4zm3 3v2h2V6zm3 0v2h2V6zm-3 4v2h2v-2zm3 0v2h2v-2zm5 2v2h2v-2zm0 4v2h2v-2z"/></svg>';
+function grp(c){return BANCOS.indexOf(c)>=0?"bco":c===EMPRESAS[0]?"emp ini":"emp"}
 function cell(it,c,ro){
+  var g=' class="'+grp(c)+'" data-g="'+(BANCOS.indexOf(c)>=0?"Banco":"Empresa")+'"';
   var v=it.marks[c[0]], id='m-'+it.id+'-'+c[0];
-  if(v!=="SIM"&&v!=="NAO")return'<td data-l="'+esc(c[1])+'"><span class="na" title="Não se aplica">-</span></td>';
+  if(v!=="SIM"&&v!=="NAO")return'<td'+g+' data-l="'+esc(c[1])+'"><span class="na" title="Não se aplica">-</span></td>';
   var t=v==="SIM"?"SIM":"NÃO", k=v==="SIM"?"sim":"nao";
-  return'<td data-l="'+esc(c[1])+'">'+(ro?'<span class="sn '+k+'">'+t+'</span>'
+  return'<td'+g+' data-l="'+esc(c[1])+'">'+(ro?'<span class="sn '+k+'">'+t+'</span>'
     :'<button class="sn '+k+'" id="'+esc(id)+'" data-id="'+esc(it.id)+'" data-c="'+c[0]+'" aria-label="'+esc(it.titulo+', '+c[1]+': '+t)+'" title="Clique para mudar para '+(v==="SIM"?"NÃO":"SIM")+'">'+t+'</button>')+'</td>';
 }
 
@@ -315,8 +328,8 @@ function render(){
     if(!list.length)return;shown++;
     var done=all.filter(function(i){return status(i)==="Concluída"}).length;
     h+='<section class="area"><div class="area-h"><h2>'+esc(m)+'</h2><span class="n">'+done+'/'+all.length+'</span></div>'
-      +'<table class="grid"><thead><tr><th rowspan="2" class="at">Atividade</th><th colspan="'+BANCOS.length+'" class="g">Bancos</th><th colspan="'+EMPRESAS.length+'" class="g e">Empresas</th></tr><tr>'
-      +COLS.map(function(c){return'<th>'+esc(c[1])+'</th>'}).join('')+'</tr></thead><tbody>'
+      +'<table class="grid"><thead><tr><th rowspan="2" class="at">Atividade</th><th colspan="'+BANCOS.length+'" class="g bco">'+BANK_SVG+'Bancos</th><th colspan="'+EMPRESAS.length+'" class="g emp ini">'+EMP_SVG+'Empresas</th></tr><tr>'
+      +COLS.map(function(c){return'<th class="'+grp(c)+'">'+esc(c[1])+'</th>'}).join('')+'</tr></thead><tbody>'
       +list.map(function(it){
         return'<tr><td class="at" style="box-shadow:inset 4px 0 0 var(--s-'+cls(it)+')"><div class="ititle">'+esc(it.titulo)+'</div><div class="foot">'+pill(it)
           +(it.updatedAt?'<span>Atualizado em '+br(it.updatedAt)+'</span>':'')
